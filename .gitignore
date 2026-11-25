@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+src/generated/
+dist/
+.DS_Store
+
+# Your own knowledge files stay private: create them locally (see content/README.md).
+content/faqs/**/*.md
+content/context/**/*.md
+
+# Local editor and assistant settings
+.claude/
+.qodo/

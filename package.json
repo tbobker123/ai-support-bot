@@ -1,0 +1,28 @@
+{
+  "name": "ai-support-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI support chatbot on Cloudflare Workers (Claude Haiku 5.5 or free Workers AI models) with email escalation.",
+  "scripts": {
+    "build:kb": "node scripts/build-knowledge.mjs",
+    "predev": "npm run build:kb",
+    "dev": "wrangler dev",
+    "predeploy": "npm run build:kb",
+    "deploy": "wrangler deploy",
+    "pretypecheck": "npm run build:kb",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build:kb",
+    "test": "vitest run",
+    "types": "wrangler types --strict-vars=false"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0",
+    "vitest": "^5.1.0",
+    "wrangler": "^4.160.0"
+  }
+}
